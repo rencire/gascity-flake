@@ -1,0 +1,10 @@
+.aider
+.aider.*
+.aider*/
+.DS_Store
+.direnv/
+.agents/skills
+.claude/skills
+.opencode/skills
+
+.entire/settings.local.json
