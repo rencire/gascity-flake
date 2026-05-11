@@ -1,8 +1,10 @@
 {
+  "enabled": true,
   "strategy_options": {
     "checkpoint_remote": {
       "provider": "github",
-      "repo": "<owner>/<checkpoint_repo>"
+      "repo": "rencire/gascity-checkpoints"
     }
-  }
+  },
+  "telemetry": false
 }

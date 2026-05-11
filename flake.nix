@@ -70,6 +70,7 @@
     in
     flakelight ./. {
       inherit inputs;
+      nixpkgs.config.allowUnfree = true;
       systems = [
         "aarch64-darwin"
         "aarch64-linux"
